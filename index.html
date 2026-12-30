@@ -20,8 +20,7 @@ body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:col
 main{flex:1;width:100%;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 20px 32px;text-align:center}
 .mark{display:block;flex:none;width:626px;height:250px;margin:0 0 -48px}
 .word{margin:0;padding-left:.5em;font-family:Jost,sans-serif;font-size:17px;font-weight:400;letter-spacing:.5em;line-height:1}
-h1{margin:clamp(44px,8vh,76px) 0 0;font-family:Jost,sans-serif;font-weight:300;font-size:clamp(34px,4.6vw,58px);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
-.ltd{margin:28px 0 0;padding-left:.42em;font-family:Jost,sans-serif;font-size:15px;font-weight:400;line-height:1.4;letter-spacing:.42em;text-transform:uppercase;color:#C9CDD3;background:linear-gradient(100deg,#8F959E 0%,#F4F5F7 32%,#A9AEB6 52%,#F4F5F7 74%,#8F959E 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.ltd{margin:clamp(40px,6vh,56px) 0 0;padding-left:.42em;font-family:Jost,sans-serif;font-size:15px;font-weight:400;line-height:1.4;letter-spacing:.42em;text-transform:uppercase;color:#C9CDD3;background:linear-gradient(100deg,#8F959E 0%,#F4F5F7 32%,#A9AEB6 52%,#F4F5F7 74%,#8F959E 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .lead{margin:18px 0 0;font-size:17px;line-height:1.6;color:#B4B8BF;text-wrap:balance}
 .join{width:100%;max-width:460px;margin-top:36px}
 .bar{display:flex;border:1px solid #6E7178;border-radius:3px;transition:border-color .15s}
@@ -53,13 +52,13 @@ footer nav a:hover{color:#F2F1EC;text-decoration:underline}
 @media (max-width:560px){
   .mark{width:510px;height:204px;margin-bottom:-38px}
   .word{font-size:15px}
-  .ltd{margin-top:22px;font-size:13px;letter-spacing:.34em;padding-left:.34em}
+  .ltd{margin-top:40px;font-size:13px;letter-spacing:.34em;padding-left:.34em}
   .join{margin-top:30px}
   .bar button{padding:0 16px}
   .bar input{padding:0 14px}
   footer{flex-direction:column;padding-bottom:16px}
 }
-@media (max-height:700px) and (min-width:561px){.mark{width:510px;height:204px;margin-bottom:-38px}h1{margin-top:32px}.ltd{margin-top:18px}.lead{margin-top:12px}.join{margin-top:26px}}
+@media (max-height:700px) and (min-width:561px){.mark{width:510px;height:204px;margin-bottom:-38px}.ltd{margin-top:30px}.lead{margin-top:12px}.join{margin-top:26px}}
 </style>
 <title>Velrix · Join the waitlist</title>
 <meta name="description" content="Velrix is a UK training label built around matching sets. Join the list for first access to Drop 01 before it opens to everyone.">
@@ -69,7 +68,7 @@ footer nav a:hover{color:#F2F1EC;text-decoration:underline}
 <meta property="og:title" content="Velrix · Join the waitlist">
 <meta property="og:description" content="Velrix is a UK training label built around matching sets. Join the list for first access to Drop 01 before it opens to everyone.">
 <meta property="og:url" content="https://wearvelrix.co.uk/">
-<meta property="og:image" content="https://wearvelrix.co.uk/og.png">
+<meta property="og:image" content="https://wearvelrix.co.uk/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -88,8 +87,7 @@ footer nav a:hover{color:#F2F1EC;text-decoration:underline}
       <polygon points="82,32.4 100,25.2 100,26.8 82,34" fill="#F2F1EC"></polygon>
       <polygon points="100,25.2 310,-58.8 310,-57.2 100,26.8" fill="url(#fr)"></polygon></g>
     </svg>
-    <p class="word">VELRIX</p>
-    <h1>Training sets, worn together.</h1>
+    <h1 class="word">VELRIX</h1>
     <p class="ltd">Limited stock only</p>
     <p class="lead">Drop 01 is coming soon. The list gets it first.</p>
     <div class="join" id="join">
